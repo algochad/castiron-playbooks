@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "codex-session-import",
+  "title": "Import Codex conversations into native omp sessions",
+  "version": "1.0.0",
+  "technique": "migration",
+  "status": "stable",
+  "requires": [
+    "omp"
+  ],
+  "applies_to": [
+    "omp"
+  ],
+  "tags": [
+    "migration",
+    "codex",
+    "omp",
+    "sessions"
+  ],
+  "entry": "PLAYBOOK.md",
+  "files": [
+    {
+      "path": "references/format-reference.md",
+      "kind": "reference",
+      "purpose": "where omp stores an imported session, field by field"
+    }
+  ],
+  "steps": [
+    "preflight",
+    "convert",
+    "verify"
+  ],
+  "verification": {
+    "command": "omp --resume",
+    "expect": "the imported conversation is listed and resumable"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "castiron-playbooks",
+  "version": "1.0.0",
+  "description": "Technique playbooks for omp: versioned file bundles that encode one repeatable procedure, with runnable scripts, references and verification. Includes the skills to read and follow a playbook, and to design and author new ones.",
+  "author": {
+    "name": "Jhon Burn Villamor"
+  },
+  "license": "MIT",
+  "keywords": [
+    "playbooks",
+    "omp",
+    "skills",
+    "procedures"
+  ]
+}
