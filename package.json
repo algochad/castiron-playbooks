@@ -1,0 +1,36 @@
+{
+  "name": "castiron-playbooks",
+  "version": "1.0.0",
+  "description": "Technique playbooks for omp: versioned file bundles that encode one repeatable procedure, with runnable scripts, references and verification.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jhon Burn Villamor",
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "playbooks",
+    "skills",
+    "procedures"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/algochad/castiron-playbooks.git"
+  },
+  "homepage": "https://github.com/algochad/castiron-playbooks#readme",
+  "bugs": {
+    "url": "https://github.com/algochad/castiron-playbooks/issues"
+  },
+  "files": [
+    ".omp-plugin",
+    "skills",
+    "playbooks",
+    "README.md",
+    "LICENSE",
+    "install.sh"
+  ],
+  "omp": {
+    "name": "castiron-playbooks",
+    "version": "1.0.0",
+    "description": "Technique playbooks for omp: the reader and author skills, plus the built-in codex-session-import playbook."
+  }
+}
