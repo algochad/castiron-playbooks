@@ -82,18 +82,18 @@ omp --resume              # the imported session is listed
 
 ## Install
 
-As an omp plugin:
+As an omp plugin — this registers the package, so omp discovers the skills
+inside it:
 
 ```bash
 omp plugin install github:algochad/castiron-playbooks
 ```
 
-Or locally — the runtime discovers these artifacts in different places, so the
-installer puts each one where it is found:
+Or, for a build without plugin support, `install.sh` puts the artifacts where
+omp discovers them:
 
 | Artifact | Location | How it is found |
 |---|---|---|
-| plugin package | `~/.omp/plugins/playbooks/` | plugin-package scan |
 | `playbook-reader` skill | `~/.omp/agent/skills/playbook-reader/` | the CLI loads user skills here |
 | `playbook-author` skill | `~/.omp/agent/skills/playbook-author/` | the CLI loads user skills here |
 | built-in playbook | `~/.omp/agent/playbooks/<id>/` | where the reader skill looks |
